@@ -1,0 +1,15 @@
+.table-view .column-header-background {
+    -fx-background-color: #b8def4;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+}
+
+.table-view .table-row-cell:even {
+    -fx-background-color: #eaf6ff;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #3478a8;
+}

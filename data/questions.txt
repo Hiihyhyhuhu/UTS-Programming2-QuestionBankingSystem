@@ -1,0 +1,46 @@
+# Course and catalogues
+COURSE
+code: 48024
+name: Programming 2
+language: en
+
+TOPIC
+code: lists
+title: Linked lists
+
+TOPIC
+code: design
+title: Object design
+
+CLO
+code: L.O.3
+text: Use a list to store many items.
+
+CLO
+code: L.O.2
+text: Explain has-a and is-a.
+
+QUESTION
+qcode: lists.general.1.0100
+topic: lists
+clo: L.O.3
+difficulty: easy
+marks: 2
+type: MCQ
+In a typical Java implementation, which structure gives the fastest access
+to the element at a known index k?
+choice!: ArrayList
+choice: LinkedList
+choice: HashMap
+choice: TreeMap
+
+QUESTION
+qcode: design.isa.1.0100
+topic: design
+clo: L.O.2
+difficulty: easy
+marks: 1
+type: TF
+A QuestionBank should extend McqQuestion, because the bank is a kind of question.
+choice: true
+choice!: false

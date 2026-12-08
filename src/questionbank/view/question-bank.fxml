@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="questionbank.controller.QuestionBankController">
+    <padding>
+        <Insets top="14" right="14" bottom="14" left="14"/>
+    </padding>
+    <top>
+        <VBox spacing="8">
+            <Label text="QuestionBank" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <HBox spacing="10">
+                <padding>
+                    <Insets top="8" bottom="8"/>
+                </padding>
+                <Label text="Topic"/>
+                <TextField fx:id="topicFilter" promptText="Filter by topic code"/>
+            </HBox>
+        </VBox>
+    </top>
+    <center>
+        <VBox spacing="8">
+            <TableView fx:id="questionTable" VBox.vgrow="ALWAYS">
+                <placeholder>
+                    <Label text="No questions"/>
+                </placeholder>
+                <columns>
+                    <TableColumn fx:id="qcodeColumn" text="qcode"/>
+                    <TableColumn fx:id="cloColumn" text="CLO"/>
+                    <TableColumn fx:id="typeColumn" text="Type"/>
+                    <TableColumn fx:id="topicColumn" text="Topic"/>
+                    <TableColumn fx:id="difficultyColumn" text="Difficulty"/>
+                    <TableColumn fx:id="marksColumn" text="Marks"/>
+                </columns>
+            </TableView>
+            <TextArea fx:id="stemArea" editable="false" wrapText="true" prefRowCount="3"/>
+            <ListView fx:id="optionsList" prefHeight="100"/>
+        </VBox>
+    </center>
+    <bottom>
+        <VBox spacing="8">
+            <HBox spacing="8">
+                <Button fx:id="addMcqButton" text="Add MCQ"/>
+                <Button fx:id="addTfButton" text="Add TF"/>
+                <Button fx:id="removeButton" text="Remove"/>
+                <Button fx:id="loadButton" text="Load"/>
+            </HBox>
+            <Label fx:id="statusLabel" text="Status:"/>
+        </VBox>
+    </bottom>
+</BorderPane>
